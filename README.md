@@ -31,6 +31,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2076-process-restricted-friend-requests) |
 ## Math
 |  |
@@ -65,4 +66,20 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
