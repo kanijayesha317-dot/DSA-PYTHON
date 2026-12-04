@@ -82,4 +82,12 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
