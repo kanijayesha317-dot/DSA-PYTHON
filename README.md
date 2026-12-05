@@ -89,5 +89,14 @@
 ## String
 |  |
 | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
