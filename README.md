@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -33,6 +34,7 @@
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 ## Math
 |  |
 | ------- |
@@ -70,6 +72,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -99,4 +102,16 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
