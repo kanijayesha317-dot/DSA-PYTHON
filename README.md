@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2256-minimum-average-difference) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -117,4 +118,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
