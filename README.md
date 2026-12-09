@@ -6,6 +6,7 @@
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -96,6 +97,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -122,4 +124,12 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2256-minimum-average-difference) |
+## Hash Table
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
