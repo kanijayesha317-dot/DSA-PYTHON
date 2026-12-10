@@ -6,6 +6,7 @@
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -107,6 +108,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
@@ -127,6 +129,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
 |  |
