@@ -8,6 +8,7 @@
 | [2256-minimum-average-difference](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -20,11 +21,13 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
 |  |
 | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -44,6 +47,7 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1201-ugly-number-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Binary Search
 |  |
