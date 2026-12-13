@@ -102,6 +102,7 @@
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3561-resulting-string-after-adjacent-removals) |
