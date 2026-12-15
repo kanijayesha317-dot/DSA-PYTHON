@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2256-minimum-average-difference) |
@@ -83,11 +84,13 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1992-find-all-groups-of-farmland) |
 ## Topological Sort
 |  |
 | ------- |
@@ -147,5 +150,6 @@
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
