@@ -13,6 +13,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -161,4 +162,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
