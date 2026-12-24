@@ -60,6 +60,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -188,4 +189,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kanijayesha317-dot/DSA-PYTHON/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
